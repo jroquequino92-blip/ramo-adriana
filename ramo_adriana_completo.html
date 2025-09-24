@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Para Adriana 💛</title>
+<style>
+  :root { --bg1: #1b002b; --bg2: #090010; --petal1: #ff8c00; --petal2: #ffd700; --petal3: #ffff00; }
+  body {
+    margin:0;
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:flex-start;
+    background: radial-gradient(circle at top, var(--bg1) 0%, var(--bg2) 100%);
+    color:#fff;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    padding:20px;
+    text-align:center;
+    overflow-x:hidden;
+  }
+  h1{font-size:2.4rem;margin:0;color:#ffde59;}
+  .sub{font-size:1.3rem;color:#ffb400;margin:10px 0 20px;}
+
+  /* ramo */
+  .ramo{ position: relative; width: 700px; height: 550px; margin:20px auto; }
+  .flor{ 
+    position: absolute; 
+    width: 100px; 
+    height: 320px; 
+    opacity: 0;
+    transform: translateY(250px);
+    animation: emerger 1.2s cubic-bezier(.2,.9,.3,1) forwards,
+               balanceo 5s ease-in-out infinite 1.5s;
+    transform-origin: bottom center; 
+  }
+  .petalo{ 
+    position: absolute; width: 36px; height: 72px;
+    background: linear-gradient(to bottom, var(--petal1), var(--petal2), var(--petal3));
+    border-radius: 50% 50% 0 0; 
+    transform-origin: bottom center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.25); 
+  }
+  .flor .petalo:nth-child(1){transform: rotate(0deg) translateY(-26px);}
+  .flor .petalo:nth-child(2){transform: rotate(30deg) translateY(-26px);}
+  .flor .petalo:nth-child(3){transform: rotate(60deg) translateY(-26px);}
+  .flor .petalo:nth-child(4){transform: rotate(90deg) translateY(-26px);}
+  .flor .petalo:nth-child(5){transform: rotate(120deg) translateY(-26px);}
+  .flor .petalo:nth-child(6){transform: rotate(150deg) translateY(-26px);}
+  .flor .petalo:nth-child(7){transform: rotate(180deg) translateY(-26px);}
+  .flor .petalo:nth-child(8){transform: rotate(210deg) translateY(-26px);}
+  .flor .petalo:nth-child(9){transform: rotate(240deg) translateY(-26px);}
+  .flor .petalo:nth-child(10){transform: rotate(270deg) translateY(-26px);}
+  .flor .petalo:nth-child(11){transform: rotate(300deg) translateY(-26px);}
+  .flor .petalo:nth-child(12){transform: rotate(330deg) translateY(-26px);}
+  .centro{ 
+    position:absolute; top:32px; left:32px; 
+    width:36px; height:36px;
+    background: radial-gradient(circle, #3b1c00 0%, #1c0c00 100%);
+    border-radius:50%;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.35) inset;
+    z-index:3;
+  }
+  .tallo{ position:absolute; bottom:-20px; left:46px; width:6px; height:260px;
+    background: linear-gradient(#1b7a2a, #0f4d14); border-radius:4px; z-index:0; }
+  .hoja{ position:absolute; width:28px; height:56px;
+    background: linear-gradient(#2e8b57,#1f6b42);
+    border-radius:50%; z-index:0; }
+  .hoja.left{ bottom:120px; left:22px; transform: rotate(-30deg); }
+  .hoja.right{ bottom:160px; left:62px; transform: rotate(28deg); }
+
+  @keyframes emerger { 
+    from{ opacity:0; transform: translateY(250px) scale(0.95); }
+    to{ opacity:1; transform: translateY(0) scale(1);} 
+  }
+  @keyframes balanceo {
+    0%{ transform: translateY(0) rotate(0deg); }
+    25%{ transform: translateY(0) rotate(2.2deg); }
+    50%{ transform: translateY(0) rotate(0deg); }
+    75%{ transform: translateY(0) rotate(-2.2deg); }
+    100%{ transform: translateY(0) rotate(0deg); }
+  }
+
+  /* frases animadas */
+  .frases{
+    margin-top:35px;
+    font-size:1.5rem;
+    line-height:1.8;
+    max-width:800px;
+    color:#ffd890;
+    min-height:90px;
+  }
+  .frase{
+    display:none;
+    white-space:nowrap;
+    overflow:hidden;
+    border-right: 3px solid #ffd890;
+    animation: typing 3s steps(40,end), blink 0.8s infinite;
+  }
+  @keyframes typing { from { width: 0; } to { width: 100%; } }
+  @keyframes blink { 50% { border-color: transparent; } }
+
+  /* imagen */
+  .imagen{ margin-top:25px; }
+  .imagen img{
+    max-width:300px;
+    border-radius:20px;
+    box-shadow:0 6px 14px rgba(0,0,0,0.6);
+    transition: transform 0.4s ease;
+  }
+  .imagen img:hover{ transform: scale(1.05); }
+</style>
+</head>
+<body>
+  <h1>💛 Para Adriana 💛</h1>
+  <div class="sub">Desde el 12-08-2022 no dejo de soñar en un mundo contigo. Siempre tuyo.</div>
+
+  <!-- 🌻 Ramo de 10 girasoles -->
+  <div class="ramo">
+    <div class="flor" style="top:80px; left:300px; animation-delay:0.2s,1.2s;">
+      <div class="petalo"></div><div class="petalo"></div><div class="petalo"></div><div class="petalo"></div>
+      <div class="petalo"></div><div class="petalo"></div><div class="petalo"></div><div class="petalo"></div>
+      <div class="petalo"></div><div class="petalo"></div><div class="petalo"></div><div class="petalo"></div>
+      <div class="centro"></div><div class="tallo"></div><div class="hoja left"></div><div class="hoja right"></div>
+    </div>
+    <div class="flor" style="top:60px; left:240px; animation-delay:0.4s,1.4s;">
+      <div class="petalo"></div><div class="petalo"></div><div class="petalo"></div><div class="petalo"></div>
+      <div class="petalo"></div><div class="petalo"></div><div class="petalo"></div><div class="petalo"></div>
+      <div class="petalo"></div><div class="petalo"></div><div class="petalo"></div><div class="petalo"></div>
+      <div class="centro"></div><div class="tallo"></div><div class="hoja left"></div><div class="hoja right"></div>
+    </div>
+    <div class="flor" style="top:60px; left:360px; animation-delay:0.6s,1.6s;">
+      <div class="petalo"></div><div class="petalo"></div><div class="petalo"></div><div class="petalo"></div>
+      <div class="petalo"></div><div class="petalo"></div><div class="petalo"></div><div class="petalo"></div>
+      <div class="petalo"></div><div class="petalo"></div><div class="petalo"></div><div class="petalo"></div>
+      <div class="centro"></div><div class="tallo"></div><div class="hoja left"></div><div class="hoja right"></div>
+    </div>
+    <div class="flor" style="top:120px; left:200px; animation-delay:0.8s,1.8s;">
+      <div class="petalo"></div><div class="petalo"></div><div class="petalo"></div><div class="petalo"></div>
+      <div class="petalo"></div><div class="petalo"></div><div class="petalo"></div><div class="petalo"></div>
+      <div class="petalo"></div><div class="petalo"></div><div class="petalo"></div><div class="petalo"></div>
+      <div class="centro"></div><div class="tallo"></div><div class="hoja left"></div><div class="hoja right"></div>
+    </div>
+    <div class="flor" style="top:120px; left:400px; animation-delay:1.0s,2.0s;">
+      <div class="petalo"></div><div class="petalo"></div><div class="petalo"></div><div class="petalo"></div>
+      <div class="petalo"></div><div class="petalo"></div><div class="petalo"></div><div class="petalo"></div>
+      <div class="petalo"></div><div class="petalo"></div><div class="petalo"></div><div class="petalo"></div>
+      <div class="centro"></div><div class="tallo"></div><div class="hoja left"></div><div class="hoja right"></div>
+    </div>
+    <div class="flor" style="top:160px; left:260px; animation-delay:1.2s,2.2s;">
+      <div class="petalo"></div><div class="petalo"></div><div class="petalo"></div><div class="petalo"></div>
+      <div class="petalo"></div><div class="petalo"></div><div class="petalo"></div><div class="petalo"></div>
+      <div class="petalo"></div><div class="petalo"></div><div class="petalo"></div><div class="petalo"></div>
+      <div class="centro"></div><div class="tallo"></div><div class="hoja left"></div><div class="hoja right"></div>
+    </div>
+    <div class="flor" style="top:160px; left:340px; animation-delay:1.4s,2.4s;">
+      <div class="petalo"></div><div class="petalo"></div><div class="petalo"></div><div class="petalo"></div>
+      <div class="petalo"></div><div class="petalo"></div><div class="petalo"></div><div class="petalo"></div>
+      <div class="petalo"></div><div class="petalo"></div><div class="petalo"></div><div class="petalo"></div>
+      <div class="centro"></div><div class="tallo"></div><div class="hoja left"></div><div class="hoja right"></div>
+    </div>
+    <div class="flor" style="top:200px; left:300px; animation-delay:1.6s,2.6s;">
+      <div class="petalo"></div><div class="petalo"></div><div class="petalo"></div><div class="petalo"></div>
+      <div class="petalo"></div><div class="petalo"></div><div class="petalo"></div><div class="petalo"></div>
+      <div class="petalo"></div><div class="petalo"></div><div class="petalo"></div><div class="petalo"></div>
+      <div class="centro"></div><div class="tallo"></div><div class="hoja left"></div><div class="hoja right"></div>
+    </div>
+    <div class="flor" style="top:200px; left:240px; animation-delay:1.8s,2.8s;">
+      <div class="petalo"></div><div class="petalo"></div><div class="petalo"></div><div class="petalo"></div>
+      <div class="petalo"></div><div class="petalo"></div><div class="petalo"></div><div class="petalo"></div>
+      <div class="petalo"></div><div class="petalo"></div><div class="petalo"></div><div class="petalo"></div>
+      <div class="centro"></div><div class="tallo"></div><div class="hoja left"></div><div class="hoja right"></div>
+    </div>
+    <div class="flor" style="top:200px; left:360px; animation-delay:2.0s,3.0s;">
+      <div class="petalo"></div><div class="petalo"></div><div class="petalo"></div><div class="petalo"></div>
+      <div class="petalo"></div><div class="petalo"></div><div class="petalo"></div><div class="petalo"></div>
+      <div class="petalo"></div><div class="petalo"></div><div class="petalo"></div><div class="petalo"></div>
+      <div class="centro"></div><div class="tallo"></div><div class="hoja left"></div><div class="hoja right"></div>
+    </div>
+  </div>
+
+  <!-- ✍️ Frases -->
+  <div class="frases">
+    <div class="frase">"Eres el sueño más bonito que nunca quiero despertar."</div>
+    <div class="frase">"A tu lado, cada día es un nuevo comienzo lleno de amor."</div>
+    <div class="frase">"Gracias por ser mi razón de sonreír."</div>
+  </div>
+
+  <!-- 🖼️ Imagen (LÍNEA 315 aprox.) -->
+  <div class="imagen">
+    <img src="adriana.jpg" alt="Mi amor Adriana">
+  </div>
+
+<script>
+  const frases = document.querySelectorAll(".frase");
+  let index = 0;
+
+  function mostrarFrase() {
+    frases.forEach(f => f.style.display = "none");
+    frases[index].style.display = "inline-block";
+
+    setTimeout(() => {
+      index = (index + 1) % frases.length;
+      mostrarFrase();
+    }, 4500);
+  }
+
+  mostrarFrase();
+</script>
+</body>
+</html>
+<!-- 🖼️ Imagen -->
+  <div class="imagen">
+    <img src="adriana.jpg" alt="Mi amor Adriana">
+  </div>
+  <script>
+  const frases = document.querySelectorAll(".frase");
